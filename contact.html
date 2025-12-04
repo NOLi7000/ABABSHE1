@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Ababshe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Ababshe</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p class="tiny">We usually respond within one business day.</p>
+    </div>
+  </header>
+
+  <main class="content container">
+    <section class="grid-3" style="grid-template-columns:2fr 1fr 1fr">
+      <form class="card reveal" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <h2>Send a message</h2>
+        <label>Full name
+          <input name="name" required placeholder="Your name" />
+        </label>
+        <label>Email
+          <input name="email" type="email" required placeholder="you@example.com" />
+        </label>
+        <label>Program
+          <select name="program" required>
+            <option value="">Select your program</option>
+            <option value="BIT">BIT</option>
+            <option value="BSSE">BSSE</option>
+            <option value="BSCS">BSCS</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" required placeholder="How can we help?"></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Submit</button>
+      </form>
+      <aside class="card reveal delay-1">
+        <h3>Details</h3>
+        <p>Email: <a href="mailto:MajinDMX00000@gmail.com">MajinDMX00000@gmail.com</a></p>
+        <p>Phone: <a href="tel:+256789560000">+256 789 560000</a></p>
+      </aside>
+      <aside class="card reveal delay-2">
+        <h3>Location</h3>
+        <p>Campus Learning Lab</p>
+        <img src="images/WhatsApp Image 2025-10-29 at 21.28.57.jpeg" alt="Learning space"/>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <strong>Ababshe</strong>
+        <p>English Learning Website — Year 2025</p>
+        <p class="tiny">Email: <a href="mailto:MajinDMX00000@gmail.com">MajinDMX00000@gmail.com</a> • Phone: <a href="tel:+256789560000">+256 789 560000</a></p>
+      </div>
+      <ul class="footer__links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="scripts/main.js"></script>
+  <script>window.__ACTIVE__='contact';</script>
+</body>
+</html>
+
+
